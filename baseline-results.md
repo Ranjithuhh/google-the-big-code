@@ -1,33 +1,32 @@
 # Baseline Results — The Big Code
 
 **Student:** Ranjithkumar M  
-**Reporting period:** Week 1 (21–26 December 2026)  
-**Actual assessment date:** [Enter actual date]
+**Challenge:** The Big Code  
+**Assessment completion date:** 29 December 2026
 
-> Fill this after personally running and checking the exercises. Do not claim a score before attempting them.
+*Completed as a catch-up activity after the original Week 1 reporting period.*
 
-## Self-assessment
+## Practical Exercise Results
 
-| Skill | Starting level | Notes |
-|---|---|---|
-| Variables and data types | [Fill in] | |
-| Input/output and type conversion | [Fill in] | |
-| Conditional statements | [Fill in] | |
-| Loops | [Fill in] | |
-| Programming logic | [Fill in] | |
-| IDE and Git basics | [Fill in] | |
-
-## Exercise results
-
-| No. | Expected result | Actual result | Status |
+| Exercise | Expected Result | Actual Result | Status |
 |---|---|---|---|
-| 1 | 24 | [Fill in] | [Pass/Retry] |
-| 2 | Pass | [Fill in] | [Pass/Retry] |
-| 3 | 1 2 3 4 5 | [Fill in] | [Pass/Retry] |
-| 4 | 30 | [Fill in] | [Pass/Retry] |
-| 5 | 5 | [Fill in] | [Pass/Retry] |
+| Type conversion | 24 | 24 | Pass |
+| Conditional statement | Pass | Pass | Pass |
+| Loop | 1 2 3 4 5 | 1 2 3 4 5 | Pass |
+| Sum of even numbers | 30 | 30 | Pass |
+| Digit counting | 5 | 5 | Pass |
+
+## Skills Practised
+- Variables and data types
+- Type conversion
+- Conditional statements
+- Loops and iterations
+- Basic programming logic
 
 ## Reflection
-- What I found easy: [Fill in]
-- What needs practice: [Fill in]
-- Next goal: [Fill in]
+
+**Strengths:** Able to understand and execute basic programming logic.
+
+**Areas to improve:** Arrays, functions and problem-solving techniques.
+
+**Next learning goal:** Practise more programming problems and improve logical thinking.
